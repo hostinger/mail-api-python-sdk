@@ -75,6 +75,7 @@ void (empty response body)
 **401** | Missing or invalid credentials. |  -  |
 **403** | Token is not authorized to manage the requested mailbox. |  -  |
 **422** | Request payload failed validation. &#x60;params&#x60; maps field name to an array of error messages. |  -  |
+**429** | Rate limit exceeded. When the &#x60;Retry-After&#x60; header is present, wait that many seconds before retrying. |  * Retry-After - Seconds to wait before the next request. <br>  |
 **500** | Server-side failure. |  -  |
 **502** | Upstream service is unavailable or returned an unexpected response. |  -  |
 **504** | Upstream service did not respond within the configured timeout. |  -  |
